@@ -6,22 +6,18 @@
 
 # Bonsai
 
-### 히스토리를 그림으로 보여 주는 git 클라이언트
+### 1초 안에 열리고, 손이 덜 가는 git 클라이언트
 
 [![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../../releases/latest)
-[![Tauri](https://img.shields.io/badge/Tauri-2-24C8D8?style=flat-square&logo=tauri&logoColor=white)](https://tauri.app)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
-[![Rust](https://img.shields.io/badge/Rust-backend-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
+[![Installer](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%ED%8C%8C%EC%9D%BC-2.5%20MB-2fbf7f?style=flat-square)](../../../releases/latest)
+[![Startup](https://img.shields.io/badge/%EC%8B%A4%ED%96%89%EB%B6%80%ED%84%B0%20%EA%B7%B8%EB%9E%98%ED%94%84%EA%B9%8C%EC%A7%80-0.9%EC%B4%88-2fbf7f?style=flat-square)](#빠름)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=flat-square&logo=windows&logoColor=white)](../../../releases/latest)
 
 **[내려받기](../../../releases/latest) | [이슈](../../../issues)**
 
-[왜](#왜) | [기능](#기능) | [두 가지 화면](#두-가지-화면) | [설치](#설치) | [업데이트](#업데이트) | [구성](#구성)
+[빠름](#빠름) | [적은 클릭](#적은-클릭) | [늘 최신](#늘-최신) | [안전](#안전) | [설치](#설치)
 
 </div>
-
-> [!NOTE]
-> Bonsai 는 PC 에 깔린 git 을 그대로, git 이 이미 가진 자격 증명으로만 실행합니다. 비밀번호를 묻지 않고, 강제 push 버튼도 없습니다.
 
 <div align="center">
 
@@ -35,70 +31,56 @@
 
 ---
 
-대부분의 git 클라이언트는 버튼 수십 개가 작은 commit 목록을 둘러싼 모양입니다. Bonsai 는 반대로 합니다. 히스토리 그래프가 창을 채우고, 매일 하는 일(stage, commit, pull, push, stash)만 위아래 테두리에 둡니다.
+히스토리 그래프가 창을 채웁니다. 매일 하는 일(stage, commit, pull, push, stash)은 테두리에 있어 한 번 누르면 되고, 나머지는 우클릭 한 번이면 됩니다.
 
-이름은 분재에서 왔습니다. 큰 git 클라이언트에서 잘 안 쓰는 가지를 쳐 내고 남은 것을 다듬었다는 뜻입니다.
-
-## 왜
+## 빠름
 
 | | |
 |---|---|
-| 🌳 **히스토리가 먼저** | branch 마다 다른 색, merge 는 곡선으로 합쳐지고 현재 branch 는 숨을 쉽니다. push 안 한 commit 과 pull 안 한 commit 은 모양이 다릅니다. |
-| ✂️ **부분 stage** | hunk 하나, 또는 고른 줄만 stage 합니다. git 의 원본 바이트로 패치를 만들어 CP949, CRLF 파일도 그대로 맞습니다. |
-| 🖱️ **끌어서 stage** | 파일을 Unstaged 와 Staged 사이로 끌어 옮깁니다. 체크박스를 누른 채 내리면 한꺼번에 체크됩니다. |
-| 🔒 **조심스럽게** | 폐기, 삭제, reset, rebase 는 실행할 명령을 먼저 보여 줍니다. `--force` 와 `reset --hard` 는 없습니다. |
-| ⚡ **실시간** | Bonsai 밖에서 한 commit, push, 파일 수정이 저절로 반영됩니다. |
-| 🌐 **4개 언어** | English, 한국어, 日本語, 中文. git 용어는 모든 언어에서 영어 그대로입니다. |
+| 📦 **설치 파일 2.5 MB** | 금방 받습니다. 사용자 폴더에 설치되어 관리자 권한 창이 뜨지 않습니다. |
+| ⚡ **0.9초 만에 그래프** | 아이콘을 더블클릭해서 commit 742개, ref 120개인 저장소의 그래프가 그려지기까지. |
+| 📜 **내리는 만큼 불러오기** | commit 을 400개씩 불러와서 긴 히스토리도 짧은 것만큼 빨리 열립니다. |
+| 🪶 **작은 창** | 960x515 로 시작해서 편집기를 가리지 않고 그래프를 봅니다. 한 번 눌러 항상 위에 고정할 수 있습니다. |
 
-## 기능
+배포본으로, Windows 11 PC 에서 처음 실행 4번의 평균입니다.
 
-| 구역 | 내용 |
+## 적은 클릭
+
+| 하려는 일 | Bonsai 에서 |
 |---|---|
-| 그래프 | branch 별 줄 색, 포커스 모드(조상과 자손만), merge 메시지로 지운 branch 이름 되살리기, 400개씩 불러오기 |
-| branch 지도 | 로컬, 원격, tag 를 폴더 트리로, 앞서고 뒤처진 commit 수, 추적 칩, 우클릭으로 checkout, merge, rebase, 이름 변경, 삭제 |
-| 변경 | Unstaged 와 Staged 카드를 나란히, hunk 와 줄 단위 stage, 그림, HTML, PDF 미리보기, 통합 또는 나란히 diff |
-| commit 메뉴 | checkout, merge, rebase, tag, 새 branch, reset(soft 또는 mixed), revert, cherry-pick, SHA 복사 |
-| 검색 | Ctrl+F 로 메시지, 작성자, 해시, 파일 경로 |
-| 원격 | fetch, pull, branch 를 고르는 push, 자동 fetch, 진행 표시와 읽기 쉬운 오류 안내 |
-| 무시 목록 | 앱 안에서 `.gitignore` 편집, 규칙마다 걸리는 파일 수, 경로 시험 |
-| 모양 | 다크와 라이트 테마, 내 배경 그림, 창 항상 위에 고정 |
+| 파일 stage | Unstaged 에서 Staged 로 끌어 놓기, 또는 체크하고 **stage** |
+| 일부 줄만 stage | diff 에서 줄을 고르고 **stage** |
+| 여러 파일 체크 | 체크박스를 누른 채 아래로 끌기 |
+| commit | 메시지를 쓰고 **commit**. 창은 저절로 닫힘 |
+| branch 전환 | branch 지도에서 더블클릭 |
+| 원격 branch 추적 | 원격 branch 를 더블클릭 |
+| commit 찾기 | `Ctrl+F`, `Enter` 와 `Shift+Enter` 로 이동 |
+| 전부 stash | 버튼 하나, 새 파일까지 |
+| commit 에 하는 모든 일 | 우클릭: checkout, merge, rebase, tag, branch, revert, cherry-pick, SHA 복사 |
 
-## 두 가지 화면
+## 늘 최신
 
-| 화면 | 이럴 때 |
-|---|---|
-| **심플** (기본) | 그래프가 창 전체이고 조작은 위아래 테두리에만 있습니다. 작은 창으로 시작합니다. |
-| **노멀** | 익숙한 도구 막대와 왼쪽 branch 지도가 있는 화면입니다. |
+- Bonsai 밖에서 한 commit, push, 파일 수정이 저절로 반영됩니다. 누를 새로고침 버튼이 없습니다.
+- pull, push 버튼에 기다리는 commit 수가 보이고, 그래프에서도 push 안 한 commit 과 pull 안 한 commit 은 모양이 다릅니다.
+- 저장소마다 자동 fetch(5, 10, 30분마다)를 켜면 원격의 새 작업이 알아서 보입니다.
+- Bonsai 새 버전은 뒤에서 받아 둡니다. 제목줄에 녹색 버튼이 뜨고, 한 번 누르면 새 버전으로 다시 켜집니다. 설정은 그대로입니다.
 
-⚙ 설정에서 언제든 바꿀 수 있고, 열린 저장소는 그대로입니다.
+## 안전
+
+- 폐기, 삭제, reset, rebase 는 실행할 명령을 먼저 보여 줍니다.
+- 강제 push 와 `reset --hard` 는 없습니다.
+- PC 에 있는 git 과 자격 증명을 그대로 씁니다. 비밀번호를 묻지 않습니다.
+- 모든 업데이트는 서명되어 있고, 서명이 맞지 않는 파일은 설치하지 않습니다.
 
 ## 설치
 
-Windows 10 이상, 64비트.
+Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 1. [최신 릴리스](../../../releases/latest)를 엽니다.
 2. `Bonsai_x.y.z_x64-setup.exe` 를 받아 실행합니다.
 
-사용자 폴더에 설치되어 관리자 권한이 필요 없습니다. 아직 코드 서명이 없어서 SmartScreen 이 막으면 **추가 정보**, **실행** 을 차례로 누르세요.
+아직 코드 서명이 없어서 SmartScreen 이 막으면 **추가 정보**, **실행** 을 차례로 누르세요.
 
-git 이 설치되어 있고 `PATH` 에 잡혀 있어야 합니다.
-
-## 업데이트
-
-Bonsai 는 켤 때마다 이 페이지를 확인합니다. 새 버전이 나와 있으면 뒤에서 받아 두고, 제목줄에 녹색 다운로드 버튼을 띄웁니다. 누르면 새 버전으로 다시 켜지고 설정은 그대로입니다.
-
-모든 업데이트는 서명되어 있고, 서명이 맞지 않는 파일은 설치하지 않습니다.
-
-## 구성
-
-| 층 | 사용 |
-|---|---|
-| 앱 | [Tauri 2](https://tauri.app) (Rust) |
-| 화면 | [React 19](https://react.dev) + TypeScript |
-| 스타일 | [Tailwind CSS 4](https://tailwindcss.com) |
-| 번들러 | [Vite](https://vite.dev) |
-| 업데이트 | [tauri-plugin-updater](https://v2.tauri.app/plugin/updater/) |
-
-소스 코드는 비공개입니다. 이 레포는 릴리스만 올리는 곳입니다.
+화면은 두 가지입니다. **심플**(기본, 그래프만)과 **노멀**(도구 막대와 branch 지도)이고 ⚙ 설정에서 바꿉니다. 언어는 English, 한국어, 日本語, 中文 을 지원합니다.
 
 ---

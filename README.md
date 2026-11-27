@@ -6,22 +6,18 @@
 
 # Bonsai
 
-### A git client that draws your history as a picture
+### A git client that opens in under a second and stays out of your way
 
 [![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../releases/latest)
-[![Tauri](https://img.shields.io/badge/Tauri-2-24C8D8?style=flat-square&logo=tauri&logoColor=white)](https://tauri.app)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev)
-[![Rust](https://img.shields.io/badge/Rust-backend-000000?style=flat-square&logo=rust&logoColor=white)](https://www.rust-lang.org)
+[![Installer](https://img.shields.io/badge/installer-2.5%20MB-2fbf7f?style=flat-square)](../../releases/latest)
+[![Startup](https://img.shields.io/badge/launch%20to%20graph-0.9%20s-2fbf7f?style=flat-square)](#fast)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=flat-square&logo=windows&logoColor=white)](../../releases/latest)
 
 **[Download](../../releases/latest) | [Issues](../../issues)**
 
-[Why](#why) | [Features](#features) | [Two layouts](#two-layouts) | [Install](#install) | [Updates](#updates) | [Stack](#stack)
+[Fast](#fast) | [Fewer clicks](#fewer-clicks) | [Always current](#always-current) | [Safe](#safe) | [Install](#install)
 
 </div>
-
-> [!NOTE]
-> Bonsai only runs the git already on your PC, with the credentials git already has. It never asks for a password and has no force push button.
 
 <div align="center">
 
@@ -35,70 +31,56 @@
 
 ---
 
-Most git clients are a toolbar of fifty buttons around a small list of commits. Bonsai turns that around: the history graph fills the window, and the few things you do every day (stage, commit, pull, push, stash) sit on its top and bottom edges.
+The history graph fills the window. What you do every day, stage, commit, pull, push, stash, sits on its edges, one click away. Everything else is a right-click away.
 
-The name comes from the tree: take a big git client, trim away what you rarely use, and shape what is left.
-
-## Why
+## Fast
 
 | | |
 |---|---|
-| 🌳 **History first** | Branches get their own colors, merges curve back in, and the current branch breathes. Unpushed and unpulled commits are drawn differently. |
-| ✂️ **Partial stage** | Stage a single hunk or just the lines you pick. Works on CP949 and CRLF files because the patch is built from git's own bytes. |
-| 🖱️ **Drag to stage** | Drag files between Unstaged and Staged. Paint checkboxes by dragging down a list. |
-| 🔒 **Careful by default** | Discard, delete, reset and rebase show the exact command first. No `--force`, no `reset --hard`. |
-| ⚡ **Live** | Commits, pushes and edits made outside Bonsai show up on their own. |
-| 🌐 **4 languages** | English, 한국어, 日本語, 中文. git terms stay in English everywhere. |
+| 📦 **2.5 MB installer** | Downloads in a blink. Installs into your user folder, no administrator prompt. |
+| ⚡ **0.9 s to the graph** | From double-clicking the icon to a drawn graph of a repository with 742 commits and 120 refs. |
+| 📜 **Endless scroll** | Commits load 400 at a time as you scroll, so big histories open as fast as small ones. |
+| 🪶 **Small window** | Starts at 960x515, enough to see the graph without covering your editor. Pin it on top with one click. |
 
-## Features
+Measured with the release build on a Windows 11 PC, average of 4 cold starts.
 
-| Area | What you get |
+## Fewer clicks
+
+| To do this | In Bonsai |
 |---|---|
-| Graph | Lane colors per branch, focus mode (ancestors and descendants only), restored names of deleted branches from merge messages, 400 commits at a time |
-| Branch map | Local, remote and tag trees with folders, ahead and behind counts, tracking chips, right-click menus for checkout, merge, rebase, rename, delete |
-| Changes | Side by side Unstaged and Staged cards, hunk and line staging, image, HTML and PDF previews, unified or split diff |
-| Commit menu | Checkout, merge, rebase onto, tag, new branch, reset (soft or mixed), revert, cherry-pick, copy SHA |
-| Search | Ctrl+F over messages, authors, hashes, or file paths |
-| Remotes | fetch, pull, push with a branch picker, optional auto fetch, progress and readable error hints |
-| Ignore list | Edit `.gitignore` inside the app, see what each rule matches, test a path |
-| Look | Dark and light themes, your own background picture, pin the window on top |
+| Stage files | Drag them from Unstaged to Staged, or check them and press **stage** |
+| Stage only some lines | Pick the lines in the diff, press **stage** |
+| Check many files | Hold the mouse on a checkbox and drag down |
+| Commit | Type the message, press **commit**. The panel closes by itself |
+| Switch branch | Double-click it in the branch map |
+| Track a remote branch | Double-click the remote branch |
+| Find a commit | `Ctrl+F`, then `Enter` and `Shift+Enter` to jump |
+| Stash everything | One button, new files included |
+| Anything on a commit | Right-click: checkout, merge, rebase, tag, branch, revert, cherry-pick, copy SHA |
 
-## Two layouts
+## Always current
 
-| Layout | For |
-|---|---|
-| **Simple** (default) | The graph is the whole window. Controls live on the top and bottom edges. Starts as a small window. |
-| **Normal** | A classic toolbar and a branch map on the left, like the clients you know. |
+- Commits, pushes and edits made outside Bonsai show up on their own. There is no refresh button to press.
+- Pull and push buttons show how many commits are waiting. Unpushed and unpulled commits look different in the graph.
+- Turn on auto fetch per repository (every 5, 10 or 30 minutes) and see new remote work without asking.
+- New Bonsai versions download in the background. A green button appears in the title bar; one click restarts you on the new version, settings kept.
 
-Switch anytime from ⚙ Settings. Open repositories stay open.
+## Safe
+
+- Discard, delete, reset and rebase show the exact command before they run.
+- No force push, no `reset --hard`.
+- Bonsai uses the git and the credentials already on your PC. It never asks for a password.
+- Every update is signed. A file with a wrong signature is not installed.
 
 ## Install
 
-Windows 10 or later, 64-bit.
+Windows 10 or later, 64-bit, with git on your `PATH`.
 
 1. Open the [latest release](../../releases/latest).
 2. Download `Bonsai_x.y.z_x64-setup.exe` and run it.
 
-Bonsai installs into your user folder, so it needs no administrator rights. The installer is not code signed yet: if SmartScreen stops it, choose **More info** and then **Run anyway**.
+The installer is not code signed yet. If SmartScreen stops it, choose **More info**, then **Run anyway**.
 
-git must be installed and on your `PATH`.
-
-## Updates
-
-Bonsai checks this page each time it starts. When a new version is out, it downloads it in the background and a green download button appears in the title bar. Click it and Bonsai restarts on the new version. Your settings are kept.
-
-Every update is signed, and Bonsai refuses a file whose signature does not match.
-
-## Stack
-
-| Layer | Used |
-|---|---|
-| Shell | [Tauri 2](https://tauri.app) (Rust) |
-| UI | [React 19](https://react.dev) + TypeScript |
-| Styling | [Tailwind CSS 4](https://tailwindcss.com) |
-| Bundler | [Vite](https://vite.dev) |
-| Updates | [tauri-plugin-updater](https://v2.tauri.app/plugin/updater/) |
-
-The source code is private. This repository only hosts releases.
+Two layouts are built in: **Simple** (default, graph only) and **Normal** (toolbar and branch map). Switch in ⚙ Settings. The app speaks English, 한국어, 日本語 and 中文.
 
 ---
