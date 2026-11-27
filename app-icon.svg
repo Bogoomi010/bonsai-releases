@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 64 64">
+  <!-- GitAssist 앱 아이콘 원본 (3D-B1: 이니셜 B = 세로 줄기 + 분기·병합 브랜치, 커밋 점 3개) -->
+  <!-- 아이콘 세트 재생성: yarn tauri icon src-tauri/icons/source/gitassist.svg -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#9a6bff"/>
+      <stop offset="1" stop-color="#4a17b8"/>
+    </linearGradient>
+    <linearGradient id="gloss" x1="0" y1="1.5" x2="0" y2="31.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="10" x2="0" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#d9ccff"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="0.35" cy="0.3" r="0.75">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="0.55" stop-color="#efe9ff"/>
+      <stop offset="1" stop-color="#a98cff"/>
+    </radialGradient>
+    <filter id="drop" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="1.6" stdDeviation="1.4" flood-color="#1b0750" flood-opacity="0.55"/>
+    </filter>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="30" rx="12.5" fill="url(#gloss)"/>
+  <rect x="0.5" y="0.5" width="63" height="63" rx="13.5" fill="none" stroke="#fff" stroke-opacity="0.25"/>
+  <g filter="url(#drop)">
+    <path d="M22 13V51" stroke="url(#tube)" stroke-width="5.5" stroke-linecap="round"/>
+    <path d="M22 13H33C44 13 44 31 33 31H22" stroke="url(#tube)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M22 31H35C47 31 47 51 35 51H22" stroke="url(#tube)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <circle cx="22" cy="13" r="5.6" fill="url(#ball)"/>
+    <circle cx="22" cy="31" r="5.6" fill="url(#ball)"/>
+    <circle cx="22" cy="51" r="5.6" fill="url(#ball)"/>
+  </g>
+</svg>
