@@ -8,7 +8,7 @@
 
 ### git 저장소를 섬 지도로 그려 주는 git 클라이언트
 
-익숙한 commit 그래프 화면도 그대로 있고, 스위치 하나로 오갑니다.
+카툰 바다, 섬 지도, 익숙한 commit 그래프 중 마음에 드는 화면으로 봅니다.
 
 [![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../../releases/latest)
 [![Installer](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%ED%8C%8C%EC%9D%BC-2.6%20MB-2fbf7f?style=flat-square)](../../../releases/latest)
@@ -16,7 +16,7 @@
 
 **[내려받기](../../../releases/latest) | [문의](../../../issues)**
 
-[섬 지도](#섬-지도) | [기존 히스토리 화면](#기존-히스토리-화면) | [적은 클릭](#적은-클릭) | [늘 최신](#늘-최신) | [안전](#안전) | [설치](#설치)
+[화면 세 가지](#화면-세-가지) | [카툰 바다](#카툰-바다) | [섬 지도](#섬-지도) | [기존 히스토리 화면](#기존-히스토리-화면) | [적은 클릭](#적은-클릭) | [늘 최신](#늘-최신) | [안전](#안전) | [설치](#설치)
 
 </div>
 
@@ -24,10 +24,7 @@
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/map-dark.png" />
-  <img src="assets/map-light.png" width="920" alt="Bonsai 섬 지도: branch 하나가 섬 하나, commit 하나가 육각형 칸 하나" />
-</picture>
+<img src="assets/sea-day.png" width="920" alt="Bonsai 카툰 바다: branch 하나가 바다 위 섬 하나, 현재 branch 에는 금테와 HEAD 칸의 등대" />
 
 <br /><br />
 
@@ -36,6 +33,89 @@
 ---
 
 branch 하나가 섬 하나, commit 하나가 칸 하나입니다. 어떤 branch 가 있는지, 어디서 갈라졌는지, 무엇이 merge 됐는지, 아직 push 하지 않은 것이 무엇인지 한눈에 보입니다. stage, commit, pull, push, stash 는 창 가장자리에 있어 한 번에 누릅니다.
+
+## 화면 세 가지
+
+<div align="center">
+<img src="assets/views.png" width="920" alt="같은 저장소를 카툰 바다, 섬 지도, 기존 히스토리 화면으로 본 모습" />
+</div>
+
+| 카툰 바다 | 섬 지도 | 기존 히스토리 화면 |
+|---|---|---|
+| 섬 지도를 살아 움직이는 카툰으로. 배, 비행기, 구름, 등대가 git 에서 일어나는 일을 보여 줍니다. | branch 는 섬, commit 은 칸. 차분하고 깔끔한 지도. | 익숙한 commit 그래프. branch 와 원격 branch 가 함께 보입니다. |
+
+마음에 드는 화면을 고르면 됩니다. ⚙ 설정의 **섬 지도** 를 켜면 히스토리에서 지도로 가고, 지도 설정에서 **카툰 바다** 를 켜면 카툰 바다가 됩니다. 세 화면 모두 변경사항, pull, push, stash 버튼은 같습니다.
+
+## 카툰 바다
+
+<div align="center">
+<img src="assets/sea.gif" width="880" alt="움직이는 카툰 바다: merge 선을 따라 오가는 돛단배, 흘러가는 구름, 섬 둘레의 물거품, 도는 등대 불빛" />
+</div>
+
+같은 지도를 카툰 바다로 그립니다. 섬 모양과 자리는 그대로이고, git 상태를 보여 주는 모습만 바뀝니다.
+
+| 바다에서 | git 에서 |
+|---|---|
+| **섬** | branch. 칸 색은 섬 지도의 branch 색 그대로입니다. |
+| **금테와 등대** | 현재 branch. 등대는 HEAD 칸에 서 있고 불빛이 돕니다. |
+| **점선 모래 칸** | 아직 push 하지 않은 commit. |
+| **안개** | 원격에만 있는 commit. |
+| **노란 깃발** | 자기 섬 없이 그 칸을 가리키는 다른 branch. |
+| **점선 뱃길** | branch 가 갈라져 나온 곳. |
+| **돛단배** | 최근 merge. merge 선을 따라 오갑니다. |
+| **화물선** | 실제로 merge 나 push 를 한 순간. |
+| **비행기** | fetch, pull. origin 쪽에서 날아옵니다. |
+
+섬에는 나무, 집, 산이 있고, 바다에는 잔물결과 구름이 흘러갑니다.
+
+### commit, merge, fetch
+
+<div align="center">
+<img src="assets/sea-commit.gif" width="800" alt="새 commit: 바닷가에 물결 고리가 퍼지고 새 칸이 솟고 등대가 새 칸으로 건너뜀" />
+</div>
+
+**commit.** 바닷가에 물결 고리가 퍼지고 새 칸이 솟으며, 등대가 새 칸으로 건너뜁니다.
+
+<div align="center">
+<img src="assets/sea-merge.gif" width="800" alt="merge: 화물선이 docs/onboarding 섬에서 main 섬으로 건너가고, 컨테이너가 새 칸이 되며 색종이가 터짐" />
+</div>
+
+**merge.** 화물선이 merge 한 branch 의 섬에서 받는 섬으로 컨테이너를 싣고 건너가고, 컨테이너 하나가 merge commit 칸이 됩니다. **push** 하면 화물선이 현재 branch 의 섬에서 origin 쪽으로 떠납니다.
+
+<div align="center">
+<img src="assets/sea-fetch.gif" width="880" alt="fetch: 오른쪽 위에서 비행기가 날아와 원격의 새 commit 이 생긴 섬에 낙하산 상자를 떨어뜨림" />
+</div>
+
+**fetch.** origin 쪽에서 비행기가 날아와 원격의 새 commit 이 생긴 자리에 낙하산 상자를 떨어뜨리고, 상자는 안개 낀 칸이 됩니다.
+
+### 켜기와 하늘 고르기
+
+<div align="center">
+<img src="assets/sea-settings.png" width="880" alt="카툰 바다를 켠 지도 설정 판: 하늘, 움직임 FPS, 층마다 스위치" />
+</div>
+
+카툰 바다는 처음에는 꺼져 있습니다. 지도 오른쪽 위 단추로 지도 설정을 열고 **카툰 바다** 를 켜면 아래를 고를 수 있습니다.
+
+| | |
+|---|---|
+| **하늘** | 낮, 노을, 밤. 앱 테마를 따라가지 않습니다. |
+| **움직임 FPS** | 15, 30, 60(기본), 최대(모니터 주사율). |
+| **층별 켜고 끄기** | 잔물결, 물거품, 구름, 섬 장식, 등대 불빛, 돛단배, 비행기와 화물선, 칸 움직임 효과. 원하지 않는 것은 끕니다. |
+
+**merge 선** 을 끄면 돛단배도 사라집니다. 고른 값은 기억해 둡니다.
+
+<div align="center">
+<table>
+<tr>
+<td><img src="assets/sea-sunset.png" width="430" alt="노을 하늘의 카툰 바다" /></td>
+<td><img src="assets/sea-night.png" width="430" alt="밤하늘의 카툰 바다" /></td>
+</tr>
+<tr>
+<td align="center">노을</td>
+<td align="center">밤</td>
+</tr>
+</table>
+</div>
 
 ## 섬 지도
 
@@ -73,6 +153,7 @@ branch 하나가 섬 하나, commit 하나가 칸 하나입니다. 어떤 branch
 | **merge 선** | 휜 merge 선을 보이거나 숨깁니다. |
 | **칸 크기** | 0.5배에서 1.15배. |
 | **선 굵기** | 0.5배에서 3배. 다리와 merge 선에 적용됩니다. |
+| **카툰 바다** | 지도를 카툰 바다로 그립니다. [카툰 바다](#카툰-바다) 참고. |
 
 고른 값은 기억해 둡니다.
 
@@ -132,4 +213,4 @@ Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 ⚙ 설정에서 화면 배치도 고를 수 있습니다. **심플**(기본, 히스토리나 지도만)과 **노멀**(도구 막대와 branch 지도)이 있고, 다크 모드도 있습니다. 언어는 English, 한국어, 日本語, 中文 을 지원합니다.
 
-<sub>화면과 녹화: Windows 11 에서 Bonsai v0.1.35, 시연용 저장소.</sub>
+<sub>화면과 녹화: Windows 11, 시연용 저장소. 카툰 바다와 화면 세 가지는 Bonsai v0.1.37, 나머지는 Bonsai v0.1.35.</sub>

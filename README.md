@@ -8,7 +8,7 @@
 
 ### Your git repository, drawn as a map of islands
 
-The classic commit graph is still there, one switch away.
+See it as a cartoon sea, a clean island map, or the classic commit graph.
 
 [![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../releases/latest)
 [![Installer](https://img.shields.io/badge/installer-2.6%20MB-2fbf7f?style=flat-square)](../../releases/latest)
@@ -16,7 +16,7 @@ The classic commit graph is still there, one switch away.
 
 **[Download](../../releases/latest) | [Issues](../../issues)**
 
-[Island map](#island-map) | [Classic history](#classic-history) | [Fewer clicks](#fewer-clicks) | [Always current](#always-current) | [Safe](#safe) | [Install](#install)
+[Three views](#three-views) | [Cartoon sea](#cartoon-sea) | [Island map](#island-map) | [Classic history](#classic-history) | [Fewer clicks](#fewer-clicks) | [Always current](#always-current) | [Safe](#safe) | [Install](#install)
 
 </div>
 
@@ -24,10 +24,7 @@ The classic commit graph is still there, one switch away.
 
 <br />
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/assets/map-dark.png" />
-  <img src="docs/assets/map-light.png" width="920" alt="Bonsai island map: each branch is an island, each commit a hexagon tile" />
-</picture>
+<img src="docs/assets/sea-day.png" width="920" alt="Bonsai cartoon sea: each branch is an island in a cartoon sea, the current branch has a gold rim and a lighthouse on HEAD" />
 
 <br /><br />
 
@@ -36,6 +33,89 @@ The classic commit graph is still there, one switch away.
 ---
 
 Every branch is an island and every commit is a tile. You see at a glance which branches exist, where they forked, what has been merged, and what you have not pushed yet. Stage, commit, pull, push and stash sit on the edges of the window, one click away.
+
+## Three views
+
+<div align="center">
+<img src="docs/assets/views.png" width="920" alt="The same repository in the three views: cartoon sea, island map and classic history" />
+</div>
+
+| Cartoon sea | Island map | Classic history |
+|---|---|---|
+| The island map as a living cartoon: boats, planes, clouds and a lighthouse show what git is doing. | Branches as islands and commits as tiles, flat and quiet. | The commit graph you already know, with branches and remote branches. |
+
+Pick the one you like. Turn on **Island map** in ⚙ Settings to leave the classic history, then turn on **Cartoon sea** in the map settings. All three share the same buttons for changes, pull, push and stash.
+
+## Cartoon sea
+
+<div align="center">
+<img src="docs/assets/sea.gif" width="880" alt="Cartoon sea in motion: sailboats crossing merge lines, drifting clouds, surf around the islands and a turning lighthouse beam" />
+</div>
+
+The same map, drawn as a cartoon sea. Islands keep their shape and their place; what changes is how git state is shown.
+
+| On the sea | In git |
+|---|---|
+| **Island** | A branch. Tiles keep the branch color of the island map. |
+| **Gold rim and lighthouse** | The current branch. The lighthouse stands on the HEAD tile and its beam turns. |
+| **Dashed sand tile** | A commit you have not pushed. |
+| **Fog** | Commits that exist only on the remote. |
+| **Yellow flag** | Another branch that points at that tile and has no island of its own. |
+| **Dotted sea lane** | Where a branch forked off. |
+| **Sailboat** | A recent merge, sailing along its merge line. |
+| **Cargo ship** | The moment you merge or push. |
+| **Plane** | A fetch or pull, flying in from the origin side. |
+
+Trees, houses and mountains dot the islands, and ripples and clouds drift across the sea.
+
+### Commit, merge, fetch
+
+<div align="center">
+<img src="docs/assets/sea-commit.gif" width="800" alt="A new commit: a ripple on the shore, the new tile rises and the lighthouse hops onto it" />
+</div>
+
+**Commit.** A ripple spreads on the shore, the new tile rises, and the lighthouse hops onto it.
+
+<div align="center">
+<img src="docs/assets/sea-merge.gif" width="800" alt="A merge: a cargo ship crosses from the docs/onboarding island to main, a container lands as the new tile and confetti bursts" />
+</div>
+
+**Merge.** A cargo ship carries containers from the merged branch to the receiving island. One container lands as the merge commit. On **push**, a cargo ship leaves your current island for the origin.
+
+<div align="center">
+<img src="docs/assets/sea-fetch.gif" width="880" alt="A fetch: a plane flies in from the top right and drops parachute crates onto the island with new remote commits" />
+</div>
+
+**Fetch.** A plane flies in from the origin side and drops parachute crates where new remote commits arrived. They land as foggy tiles.
+
+### Turn it on, pick a sky
+
+<div align="center">
+<img src="docs/assets/sea-settings.png" width="880" alt="Map settings panel with Cartoon sea turned on: sky, motion FPS and a switch for each layer" />
+</div>
+
+Cartoon sea is off by default. Open the map settings (the button at the top right of the map) and turn on **Cartoon sea**. Then you can choose:
+
+| | |
+|---|---|
+| **Sky** | Day, Sunset or Night. It does not follow the app theme. |
+| **Motion FPS** | 15, 30, 60 (default) or Max (your monitor's refresh rate). |
+| **Layers** | Ripples, Surf, Clouds, Island decorations, Lighthouse beam, Sailboats, Planes and cargo ships, Tile effects. Turn off any you do not want. |
+
+Turning off **Merge lines** also removes the sailboats. Your choices are remembered.
+
+<div align="center">
+<table>
+<tr>
+<td><img src="docs/assets/sea-sunset.png" width="430" alt="Cartoon sea with the sunset sky" /></td>
+<td><img src="docs/assets/sea-night.png" width="430" alt="Cartoon sea with the night sky" /></td>
+</tr>
+<tr>
+<td align="center">Sunset</td>
+<td align="center">Night</td>
+</tr>
+</table>
+</div>
 
 ## Island map
 
@@ -73,6 +153,7 @@ The button at the top right of the map opens the map settings:
 | **Merge lines** | Show or hide the curved merge lines. |
 | **Tile size** | 0.5x to 1.15x. |
 | **Line width** | 0.5x to 3x, for bridges and merge lines. |
+| **Cartoon sea** | Draws the map as a cartoon sea. See [Cartoon sea](#cartoon-sea). |
 
 Your choices are remembered.
 
@@ -132,4 +213,4 @@ The installer is not code signed yet. If SmartScreen stops it, choose **More inf
 
 In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. The app speaks English, 한국어, 日本語 and 中文.
 
-<sub>Screenshots and recordings: Bonsai v0.1.35 on Windows 11, with a demo repository.</sub>
+<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.37. Others: Bonsai v0.1.35.</sub>
