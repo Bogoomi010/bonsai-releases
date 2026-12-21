@@ -44,7 +44,7 @@ Every branch is an island and every commit is a tile. You see at a glance which 
 |---|---|---|
 | The island map as a living cartoon: boats, planes, clouds and a lighthouse show what git is doing. | Branches as islands and commits as tiles, flat and quiet. | The commit graph you already know, with branches and remote branches. |
 
-Pick the one you like. Turn on **Island map** in ⚙ Settings to leave the classic history, then turn on **Cartoon sea** in the map settings. All three share the same buttons for changes, pull, push and stash.
+Pick the one you like. Turn on **Island map** in ⚙ Settings to leave the classic history; the map opens as the cartoon sea. Turn on **Plain map** in the map settings for the clean island map. All three share the same buttons for changes, pull, push and stash.
 
 ## Cartoon sea
 
@@ -94,7 +94,7 @@ Trees, houses and mountains dot the islands, and ripples and clouds drift across
 <img src="docs/assets/sea-settings.png" width="880" alt="Map settings panel with Cartoon sea turned on: sky, motion FPS and a switch for each layer" />
 </div>
 
-Cartoon sea is off by default. Open the map settings (the button at the top right of the map) and turn on **Cartoon sea**. Then you can choose:
+Since v0.1.39 the map opens as the cartoon sea; turn on **Plain map** in the map settings to draw it without. Open the map settings (the button at the top right of the map) to choose:
 
 | | |
 |---|---|
@@ -127,7 +127,7 @@ Turning off **Merge lines** also removes the sailboats. Your choices are remembe
 - **Bridges and merge lines.** A branch that forked off is joined to its parent by a dotted bridge. Merges are drawn as curved lines.
 - **Unpushed and remote-only at a glance.** Commits you have not pushed are dashed, empty tiles. Islands with commits that only exist on the remote are pale.
 - **Where you are.** The current branch has a bold purple outline. HEAD is a purple dot with a ring.
-- **Move around.** Scroll to zoom. Drag the empty sea, or hold the middle button, to pan. Double-click the sea to see the whole map.
+- **Move around.** Scroll to zoom. Hold the middle button (wheel) and drag to pan. Double-click the sea to see the whole map.
 - **Look closer.** Hover a tile for a card with the message, hash, date and author. Click it to open the history of that island and the commit details. Double-click another branch's island to check it out.
 
 ### Drag a branch onto another to merge
@@ -153,7 +153,7 @@ The button at the top right of the map opens the map settings:
 | **Merge lines** | Show or hide the curved merge lines. |
 | **Tile size** | 0.5x to 1.15x. |
 | **Line width** | 0.5x to 3x, for bridges and merge lines. |
-| **Cartoon sea** | Draws the map as a cartoon sea. See [Cartoon sea](#cartoon-sea). |
+| **Plain map** | Draws the clean island map instead of the cartoon sea. See [Cartoon sea](#cartoon-sea). |
 
 Your choices are remembered.
 
