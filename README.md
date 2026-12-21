@@ -211,6 +211,6 @@ Windows 10 or later, 64-bit, with git on your `PATH`.
 
 The installer is not code signed yet. If SmartScreen stops it, choose **More info**, then **Run anyway**.
 
-In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. The app speaks English, 한국어, 日本語 and 中文.
+In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn on **Pause motion when not focused** to stop the animations while you work in other windows (since v0.1.41; they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
 
 <sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.37. Others: Bonsai v0.1.35.</sub>
