@@ -11,12 +11,12 @@
 See it as a cartoon sea, a clean island map, or the classic commit graph.
 
 [![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../releases/latest)
-[![Installer](https://img.shields.io/badge/installer-2.6%20MB-2fbf7f?style=flat-square)](../../releases/latest)
+[![Installer](https://img.shields.io/badge/installer-4.0%20MB-2fbf7f?style=flat-square)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=flat-square&logo=windows&logoColor=white)](../../releases/latest)
 
 **[Download](../../releases/latest) | [Issues](../../issues)**
 
-[Three views](#three-views) | [Cartoon sea](#cartoon-sea) | [Island map](#island-map) | [Classic history](#classic-history) | [Fewer clicks](#fewer-clicks) | [Always current](#always-current) | [Safe](#safe) | [Install](#install)
+[Three views](#three-views) | [Cartoon sea](#cartoon-sea) | [Villages](#a-village-on-every-island) | [Island map](#island-map) | [Classic history](#classic-history) | [Fewer clicks](#fewer-clicks) | [Always current](#always-current) | [Safe](#safe) | [Install](#install)
 
 </div>
 
@@ -24,7 +24,7 @@ See it as a cartoon sea, a clean island map, or the classic commit graph.
 
 <br />
 
-<img src="docs/assets/sea-day.png" width="920" alt="Bonsai cartoon sea: each branch is an island in a cartoon sea, the current branch has a gold rim and a lighthouse on HEAD" />
+<img src="docs/assets/sea-day.png" width="920" alt="Bonsai cartoon sea: a tilted view of a sea where each branch is an island with its own village, the current branch has a gold rim and a lighthouse on HEAD" />
 
 <br /><br />
 
@@ -32,7 +32,7 @@ See it as a cartoon sea, a clean island map, or the classic commit graph.
 
 ---
 
-Every branch is an island and every commit is a tile. You see at a glance which branches exist, where they forked, what has been merged, and what you have not pushed yet. Stage, commit, pull, push and stash sit on the edges of the window, one click away.
+Every branch is an island, every commit is a tile, and a village of the people who made those commits grows on top. You see at a glance which branches exist, where they forked, what has been merged, and what you have not pushed yet. Stage, commit, pull, push and stash sit on the edges of the window, one click away.
 
 ## Three views
 
@@ -42,31 +42,57 @@ Every branch is an island and every commit is a tile. You see at a glance which 
 
 | Cartoon sea | Island map | Classic history |
 |---|---|---|
-| The island map as a living cartoon: boats, planes, clouds and a lighthouse show what git is doing. | Branches as islands and commits as tiles, flat and quiet. | The commit graph you already know, with branches and remote branches. |
+| The island map as a living cartoon: a village grows on every island, and boats, planes and a lighthouse show what git is doing. | Branches as islands and commits as tiles, flat and quiet. | The commit graph you already know, with branches and remote branches. |
 
 Pick the one you like. Turn on **Island map** in ⚙ Settings to leave the classic history; the map opens as the cartoon sea. Turn on **Plain map** in the map settings for the clean island map. All three share the same buttons for changes, pull, push and stash.
+
+<div align="center">
+<img src="docs/assets/isle-normal.png" width="880" alt="The Normal layout with the island map on: toolbar, branch list and buttons in the island theme" />
+</div>
+
+With the island map on, the whole app takes the island theme: menus, buttons and dialogs too (since v0.1.49, in both the Simple and the Normal layout). Turn the island map off and the app looks as it did before.
 
 ## Cartoon sea
 
 <div align="center">
-<img src="docs/assets/sea.gif" width="880" alt="Cartoon sea in motion: sailboats crossing merge lines, drifting clouds, surf around the islands and a turning lighthouse beam" />
+<img src="docs/assets/sea.gif" width="880" alt="Cartoon sea in motion: sailboats crossing merge lines, surf around the islands, a turning lighthouse beam and a kraken surfacing and sinking" />
 </div>
 
-The same map, drawn as a cartoon sea. Islands keep their shape and their place; what changes is how git state is shown.
+The same map, drawn as a cartoon sea seen from above at an angle. Islands keep their shape and their place; what changes is how git state is shown.
 
 | On the sea | In git |
 |---|---|
 | **Island** | A branch. Tiles keep the branch color of the island map. |
+| **Village** | The people who made commits on that branch. It grows as commits pile up. |
 | **Gold rim and lighthouse** | The current branch. The lighthouse stands on the HEAD tile and its beam turns. |
 | **Dashed sand tile** | A commit you have not pushed. |
 | **Fog** | Commits that exist only on the remote. |
 | **Yellow flag** | Another branch that points at that tile and has no island of its own. |
+| **Tag flag** | A commit with a tag. |
 | **Dotted sea lane** | Where a branch forked off. |
 | **Sailboat** | A recent merge, sailing along its merge line. |
 | **Cargo ship** | The moment you merge or push. |
-| **Plane** | A fetch or pull, flying in from the origin side. |
+| **Mail plane** | A fetch or pull. It drops the commits it brought onto their new tiles. |
 
-Trees, houses and mountains dot the islands, and ripples and clouds drift across the sea.
+Ripples and clouds drift across the sea. The clouds float over the map, so they move with it when you pan.
+
+### A village on every island
+
+<div align="center">
+<img src="docs/assets/sea-town.png" width="880" alt="The main island up close: a village with houses, farmland, a windmill, a market, a fountain and a watchtower, and the lighthouse on HEAD" />
+</div>
+
+An island turns into a village as its commits pile up (since v0.1.44).
+
+- **Houses.** Everyone who made a commit on the branch gets a house. The more commits they made on that island, the bigger it is: a tent, a small house, then a large house. The roof color comes from the author's name.
+- **Buildings.** An island gets a well at 10 commits, a lumber mill at 25, and a windmill, a market and a church at 60. Fields gather into farmland. Larger islands add a blacksmith, a town hall, a fountain and a library one by one, then a castle at 1000 commits and a cathedral at 1500.
+- **Motion.** The windmill turns and smoke rises from the blacksmith and from chimneys. Now and then a whale, dolphins, seagulls, a sea turtle or a kraken passes by.
+
+<div align="center">
+<img src="docs/assets/sea-town.gif" width="800" alt="The village up close: the windmill turning and smoke rising from chimneys" />
+</div>
+
+The village is not random. It is worked out from the commit history, so the same repository always looks the same, and houses that are already there stay put as the island grows. Turn off **Island decorations** in the map settings to draw neither the villages nor the sea creatures.
 
 ### Commit, merge, fetch
 
@@ -77,16 +103,16 @@ Trees, houses and mountains dot the islands, and ripples and clouds drift across
 **Commit.** A ripple spreads on the shore, the new tile rises, and the lighthouse hops onto it.
 
 <div align="center">
-<img src="docs/assets/sea-merge.gif" width="800" alt="A merge: a cargo ship crosses from the docs/onboarding island to main, a container lands as the new tile and confetti bursts" />
+<img src="docs/assets/sea-merge.gif" width="800" alt="A merge: a cargo ship loaded with containers stops off the receiving island, the containers fly onto the new tile, then confetti and a flag pop up" />
 </div>
 
-**Merge.** A cargo ship carries containers from the merged branch to the receiving island. One container lands as the merge commit. On **push**, a cargo ship leaves your current island for the origin.
+**Merge.** A cargo ship loaded with containers crosses from the merged branch and stops just off the receiving island. When the new tile rises, the containers fly onto it one by one, then confetti and a flag in the color of the merged island pop up (since v0.1.42). On **push**, a cargo ship leaves your current island for the origin.
 
 <div align="center">
-<img src="docs/assets/sea-fetch.gif" width="880" alt="A fetch: a plane flies in from the top right and drops parachute crates onto the island with new remote commits" />
+<img src="docs/assets/sea-fetch.gif" width="880" alt="A fetch: the lighthouse lights up the remote side and a mail plane drops the fetched commits onto their new tiles" />
 </div>
 
-**Fetch.** A plane flies in from the origin side and drops parachute crates where new remote commits arrived. They land as foggy tiles.
+**Fetch, pull.** The lighthouse lights up the remote side, and a mail plane drops the commits it brought where their new tiles go, then heads back toward the origin (since v0.1.49).
 
 ### Turn it on, pick a sky
 
@@ -99,8 +125,8 @@ Since v0.1.39 the map opens as the cartoon sea; turn on **Plain map** in the map
 | | |
 |---|---|
 | **Sky** | Day, Sunset or Night. It does not follow the app theme. |
-| **Motion FPS** | 15, 30, 60 (default) or Max (your monitor's refresh rate). |
-| **Layers** | Ripples, Surf, Clouds, Island decorations, Lighthouse beam, Sailboats, Planes and cargo ships, Tile effects. Turn off any you do not want. |
+| **Motion FPS** | Off, 15, 30 (default), 60 or Max (your monitor's refresh rate). Lower uses less of your computer; higher makes the windmill turn more smoothly. |
+| **Layers** | Ripples, Surf, Clouds, Island decorations, tag flags, Lighthouse beam, Sailboats, Planes and cargo ships, Tile effects. Turn off any you do not want. |
 
 Turning off **Merge lines** also removes the sailboats. Your choices are remembered.
 
@@ -112,7 +138,7 @@ Turning off **Merge lines** also removes the sailboats. Your choices are remembe
 </tr>
 <tr>
 <td align="center">Sunset</td>
-<td align="center">Night</td>
+<td align="center">Night (some ripples glow)</td>
 </tr>
 </table>
 </div>
@@ -123,12 +149,13 @@ Turning off **Merge lines** also removes the sailboats. Your choices are remembe
 <img src="docs/assets/explore.gif" width="880" alt="Zooming and panning the island map, hovering tiles to see commit cards" />
 </div>
 
-- **One branch, one island.** The oldest commits sit in the middle, the newest on the shore. A new commit adds a tile on the shore; the other islands stay where they are.
+- **One branch, one island.** The oldest commits sit in the middle, the newest on the shore. A new commit adds a tile on the shore; the other islands stay where they are. Commits from a branch you merged and then deleted become tiles of the island that received them.
+- **Seas.** Islands of remote branches gather in one large sea per remote (such as ORIGIN). Islands whose names share a first part (feature/a, feature/b) gather in a smaller sea.
 - **Bridges and merge lines.** A branch that forked off is joined to its parent by a dotted bridge. Merges are drawn as curved lines.
 - **Unpushed and remote-only at a glance.** Commits you have not pushed are dashed, empty tiles. Islands with commits that only exist on the remote are pale.
 - **Where you are.** The current branch has a bold purple outline. HEAD is a purple dot with a ring.
 - **Move around.** Scroll to zoom. Hold the middle button (wheel) and drag to pan. Double-click the sea to see the whole map.
-- **Look closer.** Hover a tile for a card with the message, hash, date and author. Click it to open the history of that island and the commit details. Double-click another branch's island to check it out.
+- **Look closer.** Hover a tile for a card with the message, hash, date and author. Click a tile to select its island (branch) and open that island's history; click a tile of the selected island to open that commit's details and changed files. Double-click another branch's island to check it out.
 
 ### Drag a branch onto another to merge
 
@@ -150,6 +177,7 @@ The button at the top right of the map opens the map settings:
 |---|---|
 | **Island spacing** | 1x to 3x. Islands keep their shape and move apart. |
 | **Branch names** | Show or hide the island labels. |
+| **Branch lines** | Show or hide the dotted lines to where branches forked off. |
 | **Merge lines** | Show or hide the curved merge lines. |
 | **Tile size** | 0.5x to 1.15x. |
 | **Line width** | 0.5x to 3x, for bridges and merge lines. |
@@ -207,10 +235,10 @@ Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Isl
 Windows 10 or later, 64-bit, with git on your `PATH`.
 
 1. Open the [latest release](../../releases/latest).
-2. Download `Bonsai_x.y.z_x64-setup.exe` (2.6 MB) and run it. It installs into your user folder, no administrator prompt.
+2. Download `Bonsai_x.y.z_x64-setup.exe` (4.0 MB) and run it. It installs into your user folder, no administrator prompt.
 
 The installer is not code signed yet. If SmartScreen stops it, choose **More info**, then **Run anyway**.
 
-In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn on **Pause motion when not focused** to stop the animations while you work in other windows (since v0.1.41; they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
+In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn off **Motion** to stop the opening and closing effects and all motion on the island map, or turn on **Power saving mode** to stop them only while you work in other windows (they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
 
-<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.37. Others: Bonsai v0.1.35.</sub>
+<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.49. Others: Bonsai v0.1.35.</sub>
