@@ -227,7 +227,7 @@ Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Isl
 
 - Discard, delete, reset and rebase show the exact command before they run.
 - No force push, no `reset --hard`.
-- Bonsai uses the git and the credentials already on your PC. It never asks for a password.
+- Bonsai uses the git and the credentials already on your PC. When git or ssh asks for a password or passphrase, Bonsai shows the question, passes your answer straight to git and does not save it.
 - Every update is signed. A file with a wrong signature is not installed.
 
 ## Install
