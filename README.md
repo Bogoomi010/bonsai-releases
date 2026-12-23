@@ -241,4 +241,4 @@ The installer is not code signed yet. If SmartScreen stops it, choose **More inf
 
 In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn off **Motion** to stop the opening and closing effects and all motion on the island map, or turn on **Power saving mode** to stop them only while you work in other windows (they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
 
-<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.49. Others: Bonsai v0.1.35.</sub>
+<sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.49 (merge and fetch scenes: v0.1.50). Others: Bonsai v0.1.35.</sub>
