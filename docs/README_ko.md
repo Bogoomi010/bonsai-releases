@@ -2,16 +2,16 @@
 
 [English](../README.md) | **한국어**
 
-<img src="../app-icon.svg" width="96" alt="Bonsai" />
+<img src="../app-icon.png" width="96" alt="Headland" />
 
-# Bonsai
+# Headland
 
 ### git 저장소를 섬 지도로 그려 주는 git 클라이언트
 
 카툰 바다, 섬 지도, 익숙한 commit 그래프 중 마음에 드는 화면으로 봅니다.
 
-[![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../../releases/latest)
-[![Installer](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%ED%8C%8C%EC%9D%BC-4.0%20MB-2fbf7f?style=flat-square)](../../../releases/latest)
+[![Release](https://img.shields.io/github/v/release/Bogoomi010/headland-releases?style=flat-square&color=8b5cf6)](../../../releases/latest)
+[![Installer](https://img.shields.io/badge/%EC%84%A4%EC%B9%98%20%ED%8C%8C%EC%9D%BC-6.3%20MB-2fbf7f?style=flat-square)](../../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=flat-square&logo=windows&logoColor=white)](../../../releases/latest)
 
 **[내려받기](../../../releases/latest) | [문의](../../../issues)**
@@ -24,7 +24,7 @@
 
 <br />
 
-<img src="assets/sea-day.png" width="920" alt="Bonsai 카툰 바다: 비스듬히 내려다본 바다 위에 branch 마다 섬 하나, 섬마다 마을, 현재 branch 에는 금테와 HEAD 칸의 등대" />
+<img src="assets/sea-day.png" width="920" alt="Headland 카툰 바다: 비스듬히 내려다본 바다 위에 branch 마다 섬 하나, 섬마다 마을, 현재 branch 에는 금테와 HEAD 칸의 등대" />
 
 <br /><br />
 
@@ -191,7 +191,7 @@ v0.1.39부터 지도는 카툰 바다로 열립니다. 지도 오른쪽 위 단�
 <img src="assets/switch.gif" width="880" alt="설정에서 섬 지도와 기존 히스토리 화면을 오가는 모습" />
 </div>
 
-commit 그래프가 더 편하다면 그대로 쓰면 됩니다. Bonsai 는 기존 히스토리 화면으로 열리고, ⚙ 설정의 **섬 지도** 를 켜면 지도로, 끄면 다시 히스토리로 돌아옵니다. 두 화면 모두 변경사항, pull, push, stash 버튼은 같습니다.
+commit 그래프가 더 편하다면 그대로 쓰면 됩니다. Headland 는 기존 히스토리 화면으로 열리고, ⚙ 설정의 **섬 지도** 를 켜면 지도로, 끄면 다시 히스토리로 돌아옵니다. 두 화면 모두 변경사항, pull, push, stash 버튼은 같습니다.
 
 <div align="center">
 <picture>
@@ -202,7 +202,7 @@ commit 그래프가 더 편하다면 그대로 쓰면 됩니다. Bonsai 는 기�
 
 ## 적은 클릭
 
-| 하려는 일 | Bonsai 에서 |
+| 하려는 일 | Headland 에서 |
 |---|---|
 | 파일 stage | Unstaged 에서 Staged 로 끌어 놓기, 또는 체크하고 **stage** |
 | 일부 줄만 stage | diff 에서 줄을 고르고 **stage** |
@@ -217,11 +217,11 @@ commit 그래프가 더 편하다면 그대로 쓰면 됩니다. Bonsai 는 기�
 
 ## 늘 최신
 
-- Bonsai 밖에서 한 commit, push, 파일 수정이 저절로 반영됩니다. 누를 새로고침 버튼이 없습니다.
+- Headland 밖에서 한 commit, push, 파일 수정이 저절로 반영됩니다. 누를 새로고침 버튼이 없습니다.
 - pull, push 버튼에 기다리는 commit 수가 보입니다.
 - 저장소마다 자동 fetch(5, 10, 30분마다)를 켜면 원격의 새 작업이 알아서 보입니다.
 - 히스토리는 내리는 만큼 commit 을 400개씩 불러와서 긴 히스토리도 짧은 것만큼 빨리 열립니다.
-- Bonsai 새 버전은 뒤에서 받아 둡니다. 제목줄에 녹색 버튼이 뜨고, 한 번 누르면 새 버전으로 다시 켜집니다. 설정은 그대로입니다.
+- Headland 새 버전은 뒤에서 받아 둡니다. 제목줄에 녹색 버튼이 뜨고, 한 번 누르면 새 버전으로 다시 켜집니다. 설정은 그대로입니다.
 
 ## 안전
 
@@ -235,10 +235,12 @@ commit 그래프가 더 편하다면 그대로 쓰면 됩니다. Bonsai 는 기�
 Windows 10 이상, 64비트, git 이 `PATH` 에 잡혀 있어야 합니다.
 
 1. [최신 릴리스](../../../releases/latest)를 엽니다.
-2. `Bonsai_x.y.z_x64-setup.exe`(4.0 MB)를 받아 실행합니다. 사용자 폴더에 설치되어 관리자 권한 창이 뜨지 않습니다.
+2. `Headland_x.y.z_x64-setup.exe`(6.3 MB)를 받아 실행합니다. 사용자 폴더에 설치되어 관리자 권한 창이 뜨지 않습니다.
 
 아직 코드 서명이 없어서 SmartScreen 이 막으면 **추가 정보**, **실행** 을 차례로 누르세요.
 
 ⚙ 설정에서 화면 배치도 고를 수 있습니다. **심플**(기본, 히스토리나 지도만)과 **노멀**(도구 막대와 branch 지도)이 있고, 다크 모드도 있습니다. **움직임** 을 끄면 여닫는 효과와 섬 지도의 움직임이 모두 멈추고, **절전 모드** 를 켜면 다른 창을 쓰는 동안만 멈춥니다(최소화한 동안은 늘 멈춥니다). 언어는 English, 한국어, 日本語, 中文 을 지원합니다.
+
+v0.1.72 까지의 이름은 Bonsai 였습니다. Bonsai 를 쓰고 있었다면 저절로 Headland 로 업데이트되고 설정은 그대로입니다.
 
 <sub>화면과 녹화: Windows 11, 시연용 저장소. 카툰 바다와 화면 세 가지는 Bonsai v0.1.49(merge, fetch 장면은 v0.1.50), 나머지는 Bonsai v0.1.35.</sub>

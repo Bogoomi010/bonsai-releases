@@ -2,16 +2,16 @@
 
 **English** | [한국어](docs/README_ko.md)
 
-<img src="app-icon.svg" width="96" alt="Bonsai" />
+<img src="app-icon.png" width="96" alt="Headland" />
 
-# Bonsai
+# Headland
 
 ### Your git repository, drawn as a map of islands
 
 See it as a cartoon sea, a clean island map, or the classic commit graph.
 
-[![Release](https://img.shields.io/github/v/release/Bogoomi010/bonsai-releases?style=flat-square&color=8b5cf6)](../../releases/latest)
-[![Installer](https://img.shields.io/badge/installer-4.0%20MB-2fbf7f?style=flat-square)](../../releases/latest)
+[![Release](https://img.shields.io/github/v/release/Bogoomi010/headland-releases?style=flat-square&color=8b5cf6)](../../releases/latest)
+[![Installer](https://img.shields.io/badge/installer-6.3%20MB-2fbf7f?style=flat-square)](../../releases/latest)
 [![Windows](https://img.shields.io/badge/Windows-10%2B-0078D4?style=flat-square&logo=windows&logoColor=white)](../../releases/latest)
 
 **[Download](../../releases/latest) | [Issues](../../issues)**
@@ -24,7 +24,7 @@ See it as a cartoon sea, a clean island map, or the classic commit graph.
 
 <br />
 
-<img src="docs/assets/sea-day.png" width="920" alt="Bonsai cartoon sea: a tilted view of a sea where each branch is an island with its own village, the current branch has a gold rim and a lighthouse on HEAD" />
+<img src="docs/assets/sea-day.png" width="920" alt="Headland cartoon sea: a tilted view of a sea where each branch is an island with its own village, the current branch has a gold rim and a lighthouse on HEAD" />
 
 <br /><br />
 
@@ -163,7 +163,7 @@ Turning off **Merge lines** also removes the sailboats. Your choices are remembe
 <img src="docs/assets/merge.gif" width="880" alt="Dragging the docs/onboarding island onto main and merging it" />
 </div>
 
-Pick up an island and drop it on another local branch. Bonsai offers to merge it (checking out the target first if it is not the current branch) and opens the merge dialog, where you can choose `--no-ff` or `--squash`. Drag from a single tile onto the current branch and you can cherry-pick just that commit.
+Pick up an island and drop it on another local branch. Headland offers to merge it (checking out the target first if it is not the current branch) and opens the merge dialog, where you can choose `--no-ff` or `--squash`. Drag from a single tile onto the current branch and you can cherry-pick just that commit.
 
 ### Make the map yours
 
@@ -191,7 +191,7 @@ Your choices are remembered.
 <img src="docs/assets/switch.gif" width="880" alt="Switching between the island map and the classic history in Settings" />
 </div>
 
-Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Island map** in ⚙ Settings to switch to the map, and turn it off to come back. Both views share the same buttons for changes, pull, push and stash.
+Prefer a commit graph? Headland opens with the classic history view. Turn on **Island map** in ⚙ Settings to switch to the map, and turn it off to come back. Both views share the same buttons for changes, pull, push and stash.
 
 <div align="center">
 <picture>
@@ -202,7 +202,7 @@ Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Isl
 
 ## Fewer clicks
 
-| To do this | In Bonsai |
+| To do this | In Headland |
 |---|---|
 | Stage files | Drag them from Unstaged to Staged, or check them and press **stage** |
 | Stage only some lines | Pick the lines in the diff, press **stage** |
@@ -217,17 +217,17 @@ Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Isl
 
 ## Always current
 
-- Commits, pushes and edits made outside Bonsai show up on their own. There is no refresh button to press.
+- Commits, pushes and edits made outside Headland show up on their own. There is no refresh button to press.
 - Pull and push buttons show how many commits are waiting.
 - Turn on auto fetch per repository (every 5, 10 or 30 minutes) and see new remote work without asking.
 - The history loads 400 commits at a time as you scroll, so big histories open as fast as small ones.
-- New Bonsai versions download in the background. A green button appears in the title bar; one click restarts you on the new version, settings kept.
+- New Headland versions download in the background. A green button appears in the title bar; one click restarts you on the new version, settings kept.
 
 ## Safe
 
 - Discard, delete, reset and rebase show the exact command before they run.
 - No force push, no `reset --hard`.
-- Bonsai uses the git and the credentials already on your PC. When git or ssh asks for a password or passphrase, Bonsai shows the question, passes your answer straight to git and does not save it.
+- Headland uses the git and the credentials already on your PC. When git or ssh asks for a password or passphrase, Headland shows the question, passes your answer straight to git and does not save it.
 - Every update is signed. A file with a wrong signature is not installed.
 
 ## Install
@@ -235,10 +235,12 @@ Prefer a commit graph? Bonsai opens with the classic history view. Turn on **Isl
 Windows 10 or later, 64-bit, with git on your `PATH`.
 
 1. Open the [latest release](../../releases/latest).
-2. Download `Bonsai_x.y.z_x64-setup.exe` (4.0 MB) and run it. It installs into your user folder, no administrator prompt.
+2. Download `Headland_x.y.z_x64-setup.exe` (6.3 MB) and run it. It installs into your user folder, no administrator prompt.
 
 The installer is not code signed yet. If SmartScreen stops it, choose **More info**, then **Run anyway**.
 
 In ⚙ Settings you can also pick a layout, **Simple** (default, history or map only) or **Normal** (toolbar and branch map), and dark mode. Turn off **Motion** to stop the opening and closing effects and all motion on the island map, or turn on **Power saving mode** to stop them only while you work in other windows (they always stop while the window is minimized). The app speaks English, 한국어, 日本語 and 中文.
+
+Headland was called Bonsai up to v0.1.72. If you have Bonsai, it updates to Headland by itself and keeps your settings.
 
 <sub>Screenshots and recordings on Windows 11, with a demo repository. Cartoon sea and the three views: Bonsai v0.1.49 (merge and fetch scenes: v0.1.50). Others: Bonsai v0.1.35.</sub>
